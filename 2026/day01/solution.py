@@ -39,7 +39,6 @@ def part2(data):
     for _, id in heap:
         product *= id
     return product
-    pass
 
 
 if __name__ == "__main__":
